@@ -1,0 +1,43 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/fan-core",
+    "crates/fan-hw",
+    "crates/fan-power",
+    "crates/fan-engine",
+    "crates/fan-platform",
+    "crates/fan-ui",
+    "crates/fan-show",
+    "crates/app",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "LicenseRef-MITNC-1.1"
+
+[workspace.dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+windows = { version = "0.101", features = [
+    "Win32_Foundation",
+    "Win32_Storage_FileSystem",
+    "Win32_System_IO",
+    "Win32_System_Threading",
+    "Win32_System_SystemServices",
+    "Win32_Security",
+    "Win32_UI_WindowsAndMessaging",
+    "Win32_UI_Shell",
+] }
+fan-core = { path = "crates/fan-core" }
+fan-hw = { path = "crates/fan-hw" }
+fan-power = { path = "crates/fan-power" }
+fan-engine = { path = "crates/fan-engine" }
+fan-platform = { path = "crates/fan-platform" }
+fan-ui = { path = "crates/fan-ui" }
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+strip = true

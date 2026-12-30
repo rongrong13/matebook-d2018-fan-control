@@ -1,0 +1,8 @@
+* text=auto
+*.bin binary
+*.ico binary
+*.sys binary
+*.exe binary
+*.dll binary
+*.zip binary
+*.png binary

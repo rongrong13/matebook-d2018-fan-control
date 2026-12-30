@@ -1,0 +1,36 @@
+# Build output
+fan_control_rs/target/
+target/
+bin/
+obj/
+publish/
+
+# Local research archive, legacy builds, and machine-specific rollback files
+历史归档/
+native_app/
+broker_runtime/
+fan_control_rs/rollback/
+rwe/
+README_项目结构.md
+rw_elevated_broker.py
+install_hardware_channel.ps1
+start_hardware_broker.ps1
+
+# Runtime state and logs
+*.log
+*.log.*
+*.tmp
+__pycache__/
+*.pyc
+
+# Never publish kernel drivers, firmware dumps, certificates, or credentials
+*.sys
+*.bin
+*.rom
+*.fd
+*.cer
+*.pfx
+*.pem
+*.key
+.env
+.env.*
