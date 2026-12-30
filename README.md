@@ -9,7 +9,7 @@
 [![Rust](https://img.shields.io/badge/rust-stable-orange?style=for-the-badge&logo=rust)](https://www.rust-lang.org/)
 [![License](https://img.shields.io/badge/license-MITNC--1.1-orange?style=for-the-badge)](LICENSE)
 
-[简体中文](#-简体中文) · [English](#-english) · [Architecture](docs/ARCHITECTURE.md) · [Security](SECURITY.md) · [Research Notice](NOTICE.md)
+[简体中文](#-简体中文) · [English](#-english) · [Architecture](docs/ARCHITECTURE.md) · [Security](SECURITY.md)
 
 </div>
 
@@ -117,11 +117,9 @@ cargo build --release -p matebook-fan -p fan-show
 
 请勿在 Issue、PR 或讨论中上传完整 NVRAM/BIOS 转储、日志中的机器标识或未经脱敏的截图。
 
-### 学习研究用途与免责声明
+### 关于项目
 
-本项目仅供个人学习、硬件与软件研究、互操作性研究、教学讨论，以及对本人所有或已获明确授权的兼容设备进行可逆测试。**中国法下不存在普遍适用的“下载后 24 小时内删除即可免责”规则**；本项目不依赖这种说法，也不授权传播第三方专有软件、固件、驱动、密钥或设备唯一标识。
-
-完整的使用条件与责任边界见 [NOTICE.md](NOTICE.md)。
+这是一个由爱好者维护的非官方项目，只面向上面列出的 MateBook D 2018 平台。建议只在本人所有或已获授权的设备上测试；第一次调整前先确认散热正常，出现异常就停止覆盖并交还固件自动控制。
 
 ### 散热与使用提醒
 
@@ -188,9 +186,9 @@ cargo build --release -p matebook-fan -p fan-show
 
 The public repository excludes local firmware dumps, serial numbers, product keys, personal identifiers, absolute local paths, logs, rollback task XML, and third-party driver binaries. Do not upload unsanitized hardware dumps to issues or pull requests.
 
-### Research-use notice
+### About this project
 
-This project is intended only for personal study, hardware and software research, interoperability study, education, and reversible testing on devices you own or are expressly authorized to maintain. There is no generally applicable “delete within 24 hours” exemption in PRC law, and this project does not rely on one. See [NOTICE.md](NOTICE.md) for the full notice and responsibility boundaries.
+A small community project for keeping this generation of hardware usable. It targets only the verified MateBook D 2018 platform above. Test on hardware you own or are authorized to service, check the cooling system first, and stop experimenting if temperatures or fan behavior look abnormal.
 
 ### License
 
